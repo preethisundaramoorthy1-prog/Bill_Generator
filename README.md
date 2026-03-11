@@ -1,0 +1,21 @@
+Product
+- attributes
+- constructor getter setter toString
+- purposely default avoid 
+- POJO (plain old java objects) and JAVA bean
+- Java bean 
+    - private attributes
+    - public methods
+    - getter setter
+-  final 
+    - final - attribute - cannot be changed
+    - final - methods - cannot be overriden
+    - final - class - cannot be inherited
+
+- static 
+    - non-access specifier 
+    - declare members that belong to the class itself, rather than any specific instance
+- collections
+    -list
+- generic
+- polymorphism with baseclass/interface variable 
